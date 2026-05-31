@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AiAssis" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">
+            #050816
+        </item>
+
+        <item name="windowSplashScreenAnimatedIcon">
+            @drawable/logo_ai
+        </item>
+
+        <item name="postSplashScreenTheme">
+            @style/Theme.AiAssis
+        </item>
+
+    </style>
+</resources>
