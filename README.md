@@ -55,14 +55,65 @@ Sync Gradle and run the application.
 
 ## Project Structure
 
-app/
-├── model/
-├── network/
-├── repository/
-├── viewmodel/
-├── navigation/
-├── uis/
-└── ui/theme/
+MyAIApp/
+│
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/yourapp/
+│   │   │   │   ├── ui/
+│   │   │   │   │   ├── screens/
+│   │   │   │   │   │   ├── home/
+│   │   │   │   │   │   │   ├── HomeScreen.kt
+│   │   │   │   │   │   │   ├── HomeViewModel.kt
+│   │   │   │   │   │   │
+│   │   │   │   │   │   ├── chat/
+│   │   │   │   │   │   │   ├── ChatScreen.kt
+│   │   │   │   │   │   │   ├── ChatViewModel.kt
+│   │   │   │   │   │   │
+│   │   │   │   │   │   └── settings/
+│   │   │   │   │   │       ├── SettingsScreen.kt
+│   │   │   │   │   │
+│   │   │   │   │   ├── components/
+│   │   │   │   │   │   ├── AppButton.kt
+│   │   │   │   │   │   ├── MessageBubble.kt
+│   │   │   │   │   │
+│   │   │   │   │   └── theme/
+│   │   │   │   │       ├── Color.kt
+│   │   │   │   │       ├── Theme.kt
+│   │   │   │   │       ├── Type.kt
+│   │   │   │   │
+│   │   │   │   ├── data/
+│   │   │   │   │   ├── model/
+│   │   │   │   │   │   ├── Message.kt
+│   │   │   │   │   │
+│   │   │   │   │   ├── repository/
+│   │   │   │   │   │   ├── ChatRepository.kt
+│   │   │   │   │   │
+│   │   │   │   │   ├── remote/
+│   │   │   │   │   │   ├── ApiService.kt
+│   │   │   │   │   │   ├── GeminiClient.kt
+│   │   │   │   │
+│   │   │   │   ├── utils/
+│   │   │   │   │   ├── Constants.kt
+│   │   │   │   │   ├── Extensions.kt
+│   │   │   │   │
+│   │   │   │   ├── MainActivity.kt
+│   │   │   │   └── MyApp.kt
+│   │   │
+│   │   ├── AndroidManifest.xml
+│   │
+│   ├── build.gradle
+│
+├── gradle/
+├── build.gradle
+├── settings.gradle
+├── proguard-rules.pro
+│
+├── assets/
+├── screenshots/
+├── README.md
+├── .gitignore
 
 ## Author
 
