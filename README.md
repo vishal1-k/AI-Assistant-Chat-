@@ -24,38 +24,9 @@ An Android AI Chat application built using Kotlin, Jetpack Compose, MVVM Archite
 * Navigation Compose
 * OpenRouter API
 
-## Screenshots
-
-### Splash Screen
-
-<img width="600px" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (1)" src="https://github.com/user-attachments/assets/a134a09d-e577-478f-8d94-fa4fdc48c6cd" />
-
-### Chat Screen
-
-<img width="600" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (2)" src="https://github.com/user-attachments/assets/629ec807-d2b1-4bf3-9a92-31a6a8faa575" />
-<img width="600" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (3)" src="https://github.com/user-attachments/assets/694bdb0e-e5bf-46e3-8bdd-54ecb4a5316e" />
-
-## Installation
-
-### Clone Repository
-
-```bash
-git clone https://github.com/vishal1-k/AI-Assistant-Chat-.git
-```
-
-### Open Project
-
-Open the project in Android Studio.
-
-
-
-### Run App
-
-Sync Gradle and run the application.
-
 ## Project Structure
 
-MyAIApp/
+com.yourpackage.app/
 │
 ├── app/
 │   ├── src/
@@ -114,6 +85,36 @@ MyAIApp/
 ├── screenshots/
 ├── README.md
 ├── .gitignore
+
+
+## Screenshots
+
+### Splash Screen
+
+<img width="600px" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (1)" src="https://github.com/user-attachments/assets/a134a09d-e577-478f-8d94-fa4fdc48c6cd" />
+
+### Chat Screen
+
+<img width="600" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (2)" src="https://github.com/user-attachments/assets/629ec807-d2b1-4bf3-9a92-31a6a8faa575" />
+<img width="600" height="1200" alt="WhatsApp Image 2026-05-31 at 6 23 22 PM (3)" src="https://github.com/user-attachments/assets/694bdb0e-e5bf-46e3-8bdd-54ecb4a5316e" />
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/vishal1-k/AI-Assistant-Chat-.git
+```
+
+### Open Project
+
+Open the project in Android Studio.
+
+
+
+### Run App
+
+Sync Gradle and run the application.
 
 ## Author
 
